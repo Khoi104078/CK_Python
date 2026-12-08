@@ -3,3 +3,8 @@ __pycache__/
 .streamlit/secrets.toml
 output/
 .DS_Store
+venv/
+.venv/
+data/football_backup.db
+
+

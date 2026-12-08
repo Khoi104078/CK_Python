@@ -5,7 +5,7 @@
 **Nguồn dữ liệu (API football-data.org / Demo) → Thu thập (`fetch_data.py`) → Làm sạch (`clean.py`) → Cơ sở dữ liệu SQLite (`database.py`) & File CSV/JSON (`storage.py`) → Phân tích Pandas (`stats.py`) → Trực quan hóa Plotly (`charts.py`) → Ứng dụng Web tương tác Streamlit (`app.py`)**
 
 ---
-
+### CHUẨN BỊ
 ## 1. Nguồn dữ liệu
 
 - **API công khai:** [football-data.org v4](https://www.football-data.org) (free tier, giới hạn ~10 request/phút).
@@ -16,8 +16,47 @@
 
 ---
 
-## 2. Cài đặt & Chạy ứng dụng
+### 2. Cài đặt môi trường ảo (venv)
 
+Nên chạy dự án trong môi trường ảo để tránh xung đột thư viện với các dự án khác. Yêu cầu: đã cài Python 3.10 trở lên.
+
+### Bước 1: Tạo môi trường ảo
+Mở terminal tại thư mục `football_tracker` và chạy:
+
+```bash
+python -m venv .venv
+```
+*(macOS / Linux dùng `python3 -m venv .venv`)*
+
+### Bước 2: Kích hoạt môi trường ảo
+
+- **Windows PowerShell:**
+  ```powershell
+  Set-ExecutionPolicy -Scope Process RemoteSigned
+  .venv\Scripts\Activate.ps1
+  ```
+  *(Lệnh đầu chỉ cho phép chạy script trong cửa sổ terminal hiện tại, không đổi cài đặt hệ thống.)*
+- **Windows Command Prompt (CMD):**
+  ```cmd
+  .venv\Scripts\activate.bat
+  ```
+- **macOS / Linux:**
+  ```bash
+  source .venv/bin/activate
+  ```
+
+Kích hoạt thành công khi đầu dòng lệnh xuất hiện `(.venv)`.
+
+### Bước 3: Cài thư viện và chạy ứng dụng: Xem ở CHẠY DỰ ÁN
+
+### Thoát môi trường ảo
+```bash
+deactivate
+```
+
+**Lưu ý:** Mỗi lần mở terminal mới, cần kích hoạt lại môi trường ảo (Bước 2) trước khi chạy `streamlit run app.py` hoặc `python main.py ...
+
+### CHẠY DỰ ÁN
 ### Bước 1: Cài đặt thư viện
 ```bash
 pip install -r requirements.txt

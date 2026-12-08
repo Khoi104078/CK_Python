@@ -23,7 +23,7 @@ COMPETITIONS = {
     "BL1": "Bundesliga",
     "CL": "Champions League",
 }
-DEFAULT_COMPETITION = "PL"   # đổi giải đấu ở đây (hoặc dùng --comp khi chạy)
+DEFAULT_COMPETITION = "PD"   # đổi giải đấu ở đây (hoặc dùng --comp khi chạy)
 
 # --- Xử lý lỗi mạng ---
 REQUEST_TIMEOUT = 15   # giây chờ tối đa cho mỗi request
