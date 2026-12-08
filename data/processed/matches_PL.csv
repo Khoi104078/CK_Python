@@ -1,0 +1,381 @@
+﻿match_id,matchday,match_date,home_team,away_team,status,home_score,away_score,result,total_goals,home_team_id,away_team_id
+560542,1,2026-08-21,Arsenal,Coventry City,FINISHED,3,0,H,3,57,1076
+560543,1,2026-08-22,Hull City,Man United,FINISHED,2,0,H,2,322,66
+560544,1,2026-08-22,Ipswich Town,Sunderland,FINISHED,2,1,H,3,349,71
+560545,1,2026-08-22,Nottingham,Leeds United,FINISHED,0,1,A,1,351,341
+560546,1,2026-08-22,Everton,Crystal Palace,FINISHED,2,0,H,2,62,354
+560547,1,2026-08-22,Brentford,Tottenham,FINISHED,3,0,H,3,402,73
+560548,1,2026-08-23,Man City,Bournemouth,FINISHED,2,1,H,3,65,1044
+560549,1,2026-08-23,Brighton Hove,Aston Villa,FINISHED,4,0,H,4,397,58
+560550,1,2026-08-23,Newcastle,Liverpool,FINISHED,2,2,D,4,67,64
+560551,1,2026-08-24,Fulham,Chelsea,FINISHED,2,3,A,5,63,61
+560555,2,2026-08-28,Crystal Palace,Man City,FINISHED,1,4,A,5,354,65
+560552,2,2026-08-29,Liverpool,Nottingham,FINISHED,2,2,D,4,64,351
+560558,2,2026-08-29,Tottenham,Newcastle,FINISHED,0,2,A,2,73,67
+560560,2,2026-08-29,Bournemouth,Everton,FINISHED,1,1,D,2,1044,62
+560561,2,2026-08-29,Coventry City,Hull City,FINISHED,0,1,A,1,1076,322
+560553,2,2026-08-30,Man United,Ipswich Town,FINISHED,5,2,H,7,66,349
+560554,2,2026-08-30,Sunderland,Fulham,FINISHED,1,0,H,1,71,63
+560556,2,2026-08-30,Chelsea,Brighton Hove,FINISHED,4,3,H,7,61,397
+560559,2,2026-08-30,Leeds United,Brentford,FINISHED,1,1,D,2,341,402
+560557,2,2026-08-31,Aston Villa,Arsenal,FINISHED,0,1,A,1,58,57
+560566,3,2026-09-04,Ipswich Town,Liverpool,FINISHED,0,2,A,2,349,64
+560562,3,2026-09-05,Nottingham,Tottenham,FINISHED,0,0,D,0,351,73
+560563,3,2026-09-05,Man City,Coventry City,FINISHED,1,0,H,1,65,1076
+560564,3,2026-09-05,Brighton Hove,Leeds United,FINISHED,1,1,D,2,397,341
+560565,3,2026-09-05,Brentford,Sunderland,FINISHED,1,1,D,2,402,71
+560568,3,2026-09-05,Fulham,Crystal Palace,FINISHED,2,3,A,5,63,354
+560569,3,2026-09-05,Hull City,Aston Villa,FINISHED,0,0,D,0,322,58
+560571,3,2026-09-05,Newcastle,Bournemouth,FINISHED,2,2,D,4,67,1044
+560567,3,2026-09-06,Everton,Man United,FINISHED,2,2,D,4,62,66
+560570,3,2026-09-06,Arsenal,Chelsea,FINISHED,2,1,H,3,57,61
+560572,4,2026-09-12,Crystal Palace,Ipswich Town,FINISHED,2,3,A,5,354,349
+560573,4,2026-09-12,Liverpool,Fulham,FINISHED,0,0,D,0,64,63
+560574,4,2026-09-12,Aston Villa,Nottingham,FINISHED,1,2,A,3,58,351
+560575,4,2026-09-12,Tottenham,Everton,FINISHED,0,0,D,0,73,62
+560576,4,2026-09-12,Bournemouth,Brentford,FINISHED,2,2,D,4,1044,402
+560577,4,2026-09-12,Sunderland,Arsenal,FINISHED,0,2,A,2,71,57
+560581,4,2026-09-12,Chelsea,Hull City,FINISHED,2,2,D,4,61,322
+560578,4,2026-09-13,Coventry City,Brighton Hove,FINISHED,0,5,A,5,1076,397
+560580,4,2026-09-13,Man United,Man City,FINISHED,0,1,A,1,66,65
+560579,4,2026-09-14,Leeds United,Newcastle,FINISHED,4,1,H,5,341,67
+560591,5,2026-09-18,Brentford,Chelsea,FINISHED,3,0,H,3,402,61
+560584,5,2026-09-19,Everton,Ipswich Town,FINISHED,1,0,H,1,62,349
+560586,5,2026-09-19,Brighton Hove,Arsenal,FINISHED,3,0,H,3,397,57
+560587,5,2026-09-19,Tottenham,Aston Villa,FINISHED,2,3,A,5,73,58
+560588,5,2026-09-19,Newcastle,Hull City,FINISHED,2,1,H,3,67,322
+560589,5,2026-09-19,Nottingham,Coventry City,FINISHED,0,1,A,1,351,1076
+560582,5,2026-09-20,Bournemouth,Liverpool,FINISHED,0,1,A,1,1044,64
+560583,5,2026-09-20,Fulham,Man United,FINISHED,1,1,D,2,63,66
+560585,5,2026-09-20,Leeds United,Crystal Palace,FINISHED,0,0,D,0,341,354
+560590,5,2026-09-20,Man City,Sunderland,FINISHED,5,3,H,8,65,71
+560592,6,2026-10-10,Sunderland,Brighton Hove,FINISHED,0,2,A,2,71,397
+560593,6,2026-10-10,Arsenal,Leeds United,FINISHED,2,1,H,3,57,341
+560595,6,2026-10-10,Chelsea,Bournemouth,FINISHED,5,1,H,6,61,1044
+560599,6,2026-10-10,Ipswich Town,Fulham,FINISHED,2,1,H,3,349,63
+560600,6,2026-10-10,Man United,Tottenham,FINISHED,1,1,D,2,66,73
+560601,6,2026-10-10,Aston Villa,Brentford,FINISHED,2,2,D,4,58,402
+560594,6,2026-10-11,Hull City,Everton,FINISHED,2,2,D,4,322,62
+560596,6,2026-10-11,Crystal Palace,Nottingham,FINISHED,3,1,H,4,354,351
+560598,6,2026-10-11,Liverpool,Man City,FINISHED,0,3,A,3,64,65
+560597,6,2026-10-12,Coventry City,Newcastle,FINISHED,4,1,H,5,1076,67
+560602,7,2026-10-17,Fulham,Hull City,FINISHED,1,0,H,1,63,322
+560603,7,2026-10-17,Everton,Chelsea,FINISHED,0,2,A,2,62,61
+560607,7,2026-10-17,Newcastle,Aston Villa,FINISHED,0,1,A,1,67,58
+560610,7,2026-10-17,Man City,Ipswich Town,FINISHED,3,2,H,5,65,349
+560611,7,2026-10-17,Brentford,Liverpool,FINISHED,1,2,A,3,402,64
+560604,7,2026-10-18,Bournemouth,Sunderland,FINISHED,2,0,H,2,1044,71
+560605,7,2026-10-18,Leeds United,Man United,FINISHED,1,1,D,2,341,66
+560608,7,2026-10-18,Nottingham,Arsenal,FINISHED,0,1,A,1,351,57
+560609,7,2026-10-18,Brighton Hove,Crystal Palace,FINISHED,5,0,H,5,397,354
+560606,7,2026-10-19,Tottenham,Coventry City,FINISHED,3,1,H,4,73,1076
+560620,8,2026-10-23,Ipswich Town,Nottingham,FINISHED,1,1,D,2,349,351
+560614,8,2026-10-24,Aston Villa,Man City,FINISHED,2,1,H,3,58,65
+560616,8,2026-10-24,Arsenal,Everton,FINISHED,2,0,H,2,57,62
+560617,8,2026-10-24,Chelsea,Tottenham,FINISHED,0,2,A,2,61,73
+560618,8,2026-10-24,Coventry City,Fulham,FINISHED,0,1,A,1,1076,63
+560612,8,2026-10-25,Liverpool,Brighton Hove,FINISHED,2,0,H,2,64,397
+560613,8,2026-10-25,Crystal Palace,Newcastle,FINISHED,0,2,A,2,354,67
+560615,8,2026-10-25,Man United,Bournemouth,FINISHED,0,3,A,3,66,1044
+560619,8,2026-10-25,Hull City,Brentford,FINISHED,1,1,D,2,322,402
+560621,8,2026-10-25,Sunderland,Leeds United,FINISHED,0,0,D,0,71,341
+560623,9,2026-10-31,Man City,Brighton Hove,FINISHED,0,1,A,1,65,397
+560624,9,2026-10-31,Bournemouth,Leeds United,FINISHED,2,0,H,2,1044,341
+560625,9,2026-10-31,Coventry City,Sunderland,FINISHED,3,1,H,4,1076,71
+560626,9,2026-10-31,Chelsea,Man United,FINISHED,2,0,H,2,61,66
+560627,9,2026-10-31,Tottenham,Crystal Palace,FINISHED,2,0,H,2,73,354
+560628,9,2026-10-31,Aston Villa,Fulham,FINISHED,1,1,D,2,58,63
+560629,9,2026-10-31,Hull City,Ipswich Town,FINISHED,2,2,D,4,322,349
+560630,9,2026-10-31,Brentford,Nottingham,FINISHED,2,0,H,2,402,351
+560631,9,2026-11-01,Liverpool,Arsenal,FINISHED,0,1,A,1,64,57
+560622,9,2026-11-02,Newcastle,Everton,FINISHED,0,1,A,1,67,62
+560634,10,2026-11-06,Everton,Coventry City,FINISHED,3,1,H,4,62,1076
+560632,10,2026-11-07,Leeds United,Tottenham,FINISHED,1,0,H,1,341,73
+560633,10,2026-11-07,Fulham,Newcastle,FINISHED,1,1,D,2,63,67
+560640,10,2026-11-07,Arsenal,Hull City,FINISHED,1,0,H,1,57,322
+560641,10,2026-11-07,Nottingham,Man City,FINISHED,3,1,H,4,351,65
+560635,10,2026-11-08,Crystal Palace,Liverpool,FINISHED,1,3,A,4,354,64
+560636,10,2026-11-08,Sunderland,Chelsea,FINISHED,1,0,H,1,71,61
+560637,10,2026-11-08,Ipswich Town,Bournemouth,FINISHED,1,2,A,3,349,1044
+560638,10,2026-11-08,Brighton Hove,Brentford,FINISHED,2,0,H,2,397,402
+560639,10,2026-11-08,Man United,Aston Villa,FINISHED,4,4,D,8,66,58
+560642,11,2026-11-21,Chelsea,Leeds United,FINISHED,1,4,A,5,61,341
+560643,11,2026-11-21,Man City,Fulham,FINISHED,1,1,D,2,65,63
+560644,11,2026-11-21,Aston Villa,Sunderland,FINISHED,0,0,D,0,58,71
+560647,11,2026-11-21,Bournemouth,Nottingham,FINISHED,2,0,H,2,1044,351
+560648,11,2026-11-21,Tottenham,Ipswich Town,FINISHED,2,0,H,2,73,349
+560650,11,2026-11-21,Coventry City,Crystal Palace,FINISHED,3,2,H,5,1076,354
+560651,11,2026-11-21,Newcastle,Arsenal,FINISHED,2,2,D,4,67,57
+560645,11,2026-11-22,Liverpool,Man United,FINISHED,4,0,H,4,64,66
+560646,11,2026-11-22,Hull City,Brighton Hove,FINISHED,2,0,H,2,322,397
+560649,11,2026-11-23,Brentford,Everton,FINISHED,4,0,H,4,402,62
+560658,12,2026-11-27,Nottingham,Chelsea,TIMED,,,,,351,61
+560652,12,2026-11-28,Leeds United,Coventry City,TIMED,,,,,341,1076
+560653,12,2026-11-28,Ipswich Town,Aston Villa,TIMED,,,,,349,58
+560655,12,2026-11-28,Man United,Brentford,TIMED,,,,,66,402
+560654,12,2026-11-29,Arsenal,Man City,TIMED,,,,,57,65
+560656,12,2026-11-29,Everton,Liverpool,TIMED,,,,,62,64
+560657,12,2026-11-29,Fulham,Bournemouth,TIMED,,,,,63,1044
+560659,12,2026-11-29,Brighton Hove,Newcastle,TIMED,,,,,397,67
+560660,12,2026-11-29,Sunderland,Tottenham,TIMED,,,,,71,73
+560661,12,2026-11-29,Crystal Palace,Hull City,TIMED,,,,,354,322
+560668,13,2026-12-01,Coventry City,Ipswich Town,TIMED,,,,,1076,349
+560663,13,2026-12-02,Liverpool,Sunderland,TIMED,,,,,64,71
+560664,13,2026-12-02,Hull City,Nottingham,TIMED,,,,,322,351
+560665,13,2026-12-02,Chelsea,Crystal Palace,TIMED,,,,,61,354
+560666,13,2026-12-02,Aston Villa,Everton,TIMED,,,,,58,62
+560667,13,2026-12-02,Brentford,Arsenal,TIMED,,,,,402,57
+560669,13,2026-12-02,Man City,Leeds United,TIMED,,,,,65,341
+560670,13,2026-12-02,Newcastle,Man United,TIMED,,,,,67,66
+560671,13,2026-12-02,Bournemouth,Brighton Hove,TIMED,,,,,1044,397
+560662,13,2026-12-03,Tottenham,Fulham,TIMED,,,,,73,63
+560673,14,2026-12-05,Man United,Coventry City,TIMED,,,,,66,1076
+560674,14,2026-12-05,Leeds United,Ipswich Town,TIMED,,,,,341,349
+560676,14,2026-12-05,Chelsea,Liverpool,TIMED,,,,,61,64
+560677,14,2026-12-05,Brentford,Man City,TIMED,,,,,402,65
+560678,14,2026-12-05,Bournemouth,Hull City,TIMED,,,,,1044,322
+560679,14,2026-12-05,Aston Villa,Crystal Palace,TIMED,,,,,58,354
+560680,14,2026-12-05,Nottingham,Brighton Hove,TIMED,,,,,351,397
+560672,14,2026-12-06,Tottenham,Arsenal,TIMED,,,,,73,57
+560675,14,2026-12-06,Newcastle,Sunderland,TIMED,,,,,67,71
+560681,14,2026-12-06,Everton,Fulham,TIMED,,,,,62,63
+560686,15,2026-12-12,Ipswich Town,Newcastle,TIMED,,,,,349,67
+560689,15,2026-12-12,Man City,Chelsea,TIMED,,,,,65,61
+560690,15,2026-12-12,Liverpool,Leeds United,TIMED,,,,,64,341
+560691,15,2026-12-12,Fulham,Brentford,TIMED,,,,,63,402
+560682,15,2026-12-13,Sunderland,Nottingham,TIMED,,,,,71,351
+560683,15,2026-12-13,Crystal Palace,Man United,TIMED,,,,,354,66
+560685,15,2026-12-13,Brighton Hove,Everton,TIMED,,,,,397,62
+560687,15,2026-12-13,Coventry City,Aston Villa,TIMED,,,,,1076,58
+560688,15,2026-12-13,Arsenal,Bournemouth,TIMED,,,,,57,1044
+560684,15,2026-12-14,Hull City,Tottenham,TIMED,,,,,322,73
+560692,16,2026-12-19,Leeds United,Fulham,TIMED,,,,,341,63
+560695,16,2026-12-19,Brentford,Newcastle,TIMED,,,,,402,67
+560696,16,2026-12-19,Man City,Hull City,TIMED,,,,,65,322
+560698,16,2026-12-19,Bournemouth,Coventry City,TIMED,,,,,1044,1076
+560700,16,2026-12-19,Liverpool,Tottenham,TIMED,,,,,64,73
+560693,16,2026-12-20,Brighton Hove,Ipswich Town,TIMED,,,,,397,349
+560694,16,2026-12-20,Nottingham,Everton,TIMED,,,,,351,62
+560697,16,2026-12-20,Sunderland,Crystal Palace,TIMED,,,,,71,354
+560699,16,2026-12-20,Arsenal,Man United,TIMED,,,,,57,66
+560701,16,2026-12-21,Chelsea,Aston Villa,TIMED,,,,,61,58
+560702,17,2026-12-26,Aston Villa,Leeds United,TIMED,,,,,58,341
+560705,17,2026-12-26,Everton,Sunderland,TIMED,,,,,62,71
+560707,17,2026-12-26,Newcastle,Man City,TIMED,,,,,67,65
+560708,17,2026-12-26,Fulham,Brighton Hove,TIMED,,,,,63,397
+560709,17,2026-12-26,Tottenham,Bournemouth,TIMED,,,,,73,1044
+560710,17,2026-12-26,Hull City,Liverpool,TIMED,,,,,322,64
+560711,17,2026-12-26,Ipswich Town,Brentford,TIMED,,,,,349,402
+560703,17,2026-12-27,Man United,Nottingham,TIMED,,,,,66,351
+560704,17,2026-12-27,Crystal Palace,Arsenal,TIMED,,,,,354,57
+560706,17,2026-12-27,Coventry City,Chelsea,TIMED,,,,,1076,61
+560716,18,2026-12-29,Hull City,Leeds United,TIMED,,,,,322,341
+560719,18,2026-12-29,Tottenham,Brighton Hove,TIMED,,,,,73,397
+560720,18,2026-12-29,Everton,Man City,TIMED,,,,,62,65
+560712,18,2026-12-30,Fulham,Arsenal,TIMED,,,,,63,57
+560713,18,2026-12-30,Coventry City,Brentford,TIMED,,,,,1076,402
+560714,18,2026-12-30,Aston Villa,Liverpool,TIMED,,,,,58,64
+560715,18,2026-12-30,Newcastle,Nottingham,TIMED,,,,,67,351
+560717,18,2026-12-30,Man United,Sunderland,TIMED,,,,,66,71
+560718,18,2026-12-30,Ipswich Town,Chelsea,TIMED,,,,,349,61
+560721,18,2026-12-30,Crystal Palace,Bournemouth,TIMED,,,,,354,1044
+560724,19,2027-01-01,Leeds United,Everton,TIMED,,,,,341,62
+560722,19,2027-01-02,Bournemouth,Aston Villa,TIMED,,,,,1044,58
+560723,19,2027-01-02,Brentford,Crystal Palace,TIMED,,,,,402,354
+560725,19,2027-01-02,Arsenal,Ipswich Town,TIMED,,,,,57,349
+560726,19,2027-01-02,Sunderland,Hull City,TIMED,,,,,71,322
+560727,19,2027-01-02,Liverpool,Coventry City,TIMED,,,,,64,1076
+560729,19,2027-01-02,Nottingham,Fulham,TIMED,,,,,351,63
+560730,19,2027-01-02,Brighton Hove,Man United,TIMED,,,,,397,66
+560728,19,2027-01-03,Chelsea,Newcastle,TIMED,,,,,61,67
+560731,19,2027-01-03,Man City,Tottenham,TIMED,,,,,65,73
+560732,20,2027-01-05,Arsenal,Brentford,TIMED,,,,,57,402
+560735,20,2027-01-05,Brighton Hove,Bournemouth,TIMED,,,,,397,1044
+560736,20,2027-01-05,Nottingham,Hull City,TIMED,,,,,351,322
+560738,20,2027-01-05,Everton,Aston Villa,TIMED,,,,,62,58
+560739,20,2027-01-05,Sunderland,Liverpool,TIMED,,,,,71,64
+560733,20,2027-01-06,Leeds United,Man City,TIMED,,,,,341,65
+560737,20,2027-01-06,Fulham,Tottenham,TIMED,,,,,63,73
+560740,20,2027-01-06,Crystal Palace,Chelsea,TIMED,,,,,354,61
+560741,20,2027-01-06,Ipswich Town,Coventry City,TIMED,,,,,349,1076
+560734,20,2027-01-07,Man United,Newcastle,TIMED,,,,,66,67
+560743,21,2027-01-16,Man City,Nottingham,TIMED,,,,,65,351
+560744,21,2027-01-16,Chelsea,Sunderland,TIMED,,,,,61,71
+560746,21,2027-01-16,Aston Villa,Man United,TIMED,,,,,58,66
+560748,21,2027-01-16,Coventry City,Everton,TIMED,,,,,1076,62
+560749,21,2027-01-16,Liverpool,Crystal Palace,TIMED,,,,,64,354
+560750,21,2027-01-16,Hull City,Arsenal,TIMED,,,,,322,57
+560751,21,2027-01-16,Newcastle,Fulham,TIMED,,,,,67,63
+560742,21,2027-01-17,Bournemouth,Ipswich Town,TIMED,,,,,1044,349
+560747,21,2027-01-17,Tottenham,Leeds United,TIMED,,,,,73,341
+560745,21,2027-01-18,Brentford,Brighton Hove,TIMED,,,,,402,397
+560752,22,2027-01-23,Ipswich Town,Hull City,TIMED,,,,,349,322
+560756,22,2027-01-23,Arsenal,Newcastle,TIMED,,,,,57,67
+560758,22,2027-01-23,Fulham,Aston Villa,TIMED,,,,,63,58
+560760,22,2027-01-23,Brighton Hove,Man City,TIMED,,,,,397,65
+560753,22,2027-01-24,Everton,Brentford,TIMED,,,,,62,402
+560754,22,2027-01-24,Sunderland,Coventry City,TIMED,,,,,71,1076
+560755,22,2027-01-24,Nottingham,Bournemouth,TIMED,,,,,351,1044
+560759,22,2027-01-24,Man United,Liverpool,TIMED,,,,,66,64
+560761,22,2027-01-24,Crystal Palace,Tottenham,TIMED,,,,,354,73
+560757,22,2027-01-25,Leeds United,Chelsea,TIMED,,,,,341,61
+560764,23,2027-01-30,Newcastle,Brighton Hove,TIMED,,,,,67,397
+560768,23,2027-01-30,Chelsea,Nottingham,TIMED,,,,,61,351
+560769,23,2027-01-30,Liverpool,Everton,TIMED,,,,,64,62
+560771,23,2027-01-30,Aston Villa,Ipswich Town,TIMED,,,,,58,349
+560762,23,2027-01-31,Tottenham,Sunderland,TIMED,,,,,73,71
+560765,23,2027-01-31,Hull City,Crystal Palace,TIMED,,,,,322,354
+560766,23,2027-01-31,Coventry City,Leeds United,TIMED,,,,,1076,341
+560767,23,2027-01-31,Bournemouth,Fulham,TIMED,,,,,1044,63
+560770,23,2027-01-31,Man City,Arsenal,TIMED,,,,,65,57
+560763,23,2027-02-01,Brentford,Man United,TIMED,,,,,402,66
+560772,24,2027-02-06,Arsenal,Liverpool,TIMED,,,,,57,64
+560773,24,2027-02-06,Brighton Hove,Hull City,TIMED,,,,,397,322
+560774,24,2027-02-06,Sunderland,Aston Villa,TIMED,,,,,71,58
+560775,24,2027-02-06,Crystal Palace,Coventry City,TIMED,,,,,354,1076
+560776,24,2027-02-06,Ipswich Town,Tottenham,TIMED,,,,,349,73
+560777,24,2027-02-06,Everton,Newcastle,TIMED,,,,,62,67
+560778,24,2027-02-06,Fulham,Man City,TIMED,,,,,63,65
+560779,24,2027-02-06,Leeds United,Bournemouth,TIMED,,,,,341,1044
+560780,24,2027-02-06,Man United,Chelsea,TIMED,,,,,66,61
+560781,24,2027-02-06,Nottingham,Brentford,TIMED,,,,,351,402
+560782,25,2027-02-10,Everton,Leeds United,TIMED,,,,,62,341
+560783,25,2027-02-10,Coventry City,Liverpool,TIMED,,,,,1076,64
+560784,25,2027-02-10,Hull City,Sunderland,TIMED,,,,,322,71
+560785,25,2027-02-10,Aston Villa,Bournemouth,TIMED,,,,,58,1044
+560786,25,2027-02-10,Crystal Palace,Brentford,TIMED,,,,,354,402
+560787,25,2027-02-10,Newcastle,Chelsea,TIMED,,,,,67,61
+560788,25,2027-02-10,Fulham,Nottingham,TIMED,,,,,63,351
+560789,25,2027-02-10,Tottenham,Man City,TIMED,,,,,73,65
+560790,25,2027-02-10,Man United,Brighton Hove,TIMED,,,,,66,397
+560791,25,2027-02-10,Ipswich Town,Arsenal,TIMED,,,,,349,57
+560792,26,2027-02-20,Man City,Newcastle,TIMED,,,,,65,67
+560793,26,2027-02-20,Bournemouth,Crystal Palace,TIMED,,,,,1044,354
+560794,26,2027-02-20,Brentford,Coventry City,TIMED,,,,,402,1076
+560795,26,2027-02-20,Chelsea,Ipswich Town,TIMED,,,,,61,349
+560796,26,2027-02-20,Liverpool,Hull City,TIMED,,,,,64,322
+560797,26,2027-02-20,Arsenal,Fulham,TIMED,,,,,57,63
+560798,26,2027-02-20,Nottingham,Man United,TIMED,,,,,351,66
+560799,26,2027-02-20,Brighton Hove,Tottenham,TIMED,,,,,397,73
+560800,26,2027-02-20,Sunderland,Everton,TIMED,,,,,71,62
+560801,26,2027-02-20,Leeds United,Aston Villa,TIMED,,,,,341,58
+560802,27,2027-02-27,Crystal Palace,Sunderland,TIMED,,,,,354,71
+560803,27,2027-02-27,Man United,Arsenal,TIMED,,,,,66,57
+560804,27,2027-02-27,Ipswich Town,Brighton Hove,TIMED,,,,,349,397
+560805,27,2027-02-27,Coventry City,Bournemouth,TIMED,,,,,1076,1044
+560806,27,2027-02-27,Everton,Nottingham,TIMED,,,,,62,351
+560807,27,2027-02-27,Fulham,Leeds United,TIMED,,,,,63,341
+560808,27,2027-02-27,Aston Villa,Chelsea,TIMED,,,,,58,61
+560809,27,2027-02-27,Tottenham,Liverpool,TIMED,,,,,73,64
+560810,27,2027-02-27,Newcastle,Brentford,TIMED,,,,,67,402
+560811,27,2027-02-27,Hull City,Man City,TIMED,,,,,322,65
+560812,28,2027-03-03,Nottingham,Newcastle,TIMED,,,,,351,67
+560813,28,2027-03-03,Bournemouth,Tottenham,TIMED,,,,,1044,73
+560814,28,2027-03-03,Man City,Everton,TIMED,,,,,65,62
+560815,28,2027-03-03,Arsenal,Crystal Palace,TIMED,,,,,57,354
+560816,28,2027-03-03,Leeds United,Hull City,TIMED,,,,,341,322
+560817,28,2027-03-03,Sunderland,Man United,TIMED,,,,,71,66
+560818,28,2027-03-03,Liverpool,Aston Villa,TIMED,,,,,64,58
+560819,28,2027-03-03,Brighton Hove,Fulham,TIMED,,,,,397,63
+560820,28,2027-03-03,Brentford,Ipswich Town,TIMED,,,,,402,349
+560821,28,2027-03-03,Chelsea,Coventry City,TIMED,,,,,61,1076
+560822,29,2027-03-13,Leeds United,Brighton Hove,TIMED,,,,,341,397
+560823,29,2027-03-13,Tottenham,Nottingham,TIMED,,,,,73,351
+560824,29,2027-03-13,Crystal Palace,Fulham,TIMED,,,,,354,63
+560825,29,2027-03-13,Liverpool,Ipswich Town,TIMED,,,,,64,349
+560826,29,2027-03-13,Coventry City,Man City,TIMED,,,,,1076,65
+560827,29,2027-03-13,Bournemouth,Newcastle,TIMED,,,,,1044,67
+560828,29,2027-03-13,Chelsea,Arsenal,TIMED,,,,,61,57
+560829,29,2027-03-13,Aston Villa,Hull City,TIMED,,,,,58,322
+560830,29,2027-03-13,Man United,Everton,TIMED,,,,,66,62
+560831,29,2027-03-13,Sunderland,Brentford,TIMED,,,,,71,402
+560832,30,2027-03-20,Brentford,Bournemouth,TIMED,,,,,402,1044
+560833,30,2027-03-20,Brighton Hove,Coventry City,TIMED,,,,,397,1076
+560834,30,2027-03-20,Man City,Man United,TIMED,,,,,65,66
+560835,30,2027-03-20,Ipswich Town,Crystal Palace,TIMED,,,,,349,354
+560836,30,2027-03-20,Arsenal,Sunderland,TIMED,,,,,57,71
+560837,30,2027-03-20,Fulham,Liverpool,TIMED,,,,,63,64
+560838,30,2027-03-20,Hull City,Chelsea,TIMED,,,,,322,61
+560839,30,2027-03-20,Nottingham,Aston Villa,TIMED,,,,,351,58
+560840,30,2027-03-20,Everton,Tottenham,TIMED,,,,,62,73
+560841,30,2027-03-20,Newcastle,Leeds United,TIMED,,,,,67,341
+560842,31,2027-04-10,Sunderland,Ipswich Town,TIMED,,,,,71,349
+560843,31,2027-04-10,Leeds United,Nottingham,TIMED,,,,,341,351
+560844,31,2027-04-10,Man United,Hull City,TIMED,,,,,66,322
+560845,31,2027-04-10,Chelsea,Fulham,TIMED,,,,,61,63
+560846,31,2027-04-10,Liverpool,Newcastle,TIMED,,,,,64,67
+560847,31,2027-04-10,Coventry City,Arsenal,TIMED,,,,,1076,57
+560848,31,2027-04-10,Bournemouth,Man City,TIMED,,,,,1044,65
+560849,31,2027-04-10,Crystal Palace,Everton,TIMED,,,,,354,62
+560850,31,2027-04-10,Tottenham,Brentford,TIMED,,,,,73,402
+560851,31,2027-04-10,Aston Villa,Brighton Hove,TIMED,,,,,58,397
+560852,32,2027-04-17,Brighton Hove,Chelsea,TIMED,,,,,397,61
+560853,32,2027-04-17,Fulham,Sunderland,TIMED,,,,,63,71
+560854,32,2027-04-17,Brentford,Leeds United,TIMED,,,,,402,341
+560855,32,2027-04-17,Nottingham,Liverpool,TIMED,,,,,351,64
+560856,32,2027-04-17,Hull City,Coventry City,TIMED,,,,,322,1076
+560857,32,2027-04-17,Arsenal,Aston Villa,TIMED,,,,,57,58
+560858,32,2027-04-17,Ipswich Town,Man United,TIMED,,,,,349,66
+560859,32,2027-04-17,Man City,Crystal Palace,TIMED,,,,,65,354
+560860,32,2027-04-17,Newcastle,Tottenham,TIMED,,,,,67,73
+560861,32,2027-04-17,Everton,Bournemouth,TIMED,,,,,62,1044
+560862,33,2027-04-24,Chelsea,Man City,TIMED,,,,,61,65
+560863,33,2027-04-24,Bournemouth,Arsenal,TIMED,,,,,1044,57
+560864,33,2027-04-24,Tottenham,Hull City,TIMED,,,,,73,322
+560865,33,2027-04-24,Man United,Crystal Palace,TIMED,,,,,66,354
+560866,33,2027-04-24,Everton,Brighton Hove,TIMED,,,,,62,397
+560867,33,2027-04-24,Nottingham,Sunderland,TIMED,,,,,351,71
+560868,33,2027-04-24,Newcastle,Ipswich Town,TIMED,,,,,67,349
+560869,33,2027-04-24,Aston Villa,Coventry City,TIMED,,,,,58,1076
+560870,33,2027-04-24,Brentford,Fulham,TIMED,,,,,402,63
+560871,33,2027-04-24,Leeds United,Liverpool,TIMED,,,,,341,64
+560872,34,2027-05-01,Sunderland,Newcastle,TIMED,,,,,71,67
+560873,34,2027-05-01,Brighton Hove,Nottingham,TIMED,,,,,397,351
+560874,34,2027-05-01,Coventry City,Man United,TIMED,,,,,1076,66
+560875,34,2027-05-01,Hull City,Bournemouth,TIMED,,,,,322,1044
+560876,34,2027-05-01,Man City,Brentford,TIMED,,,,,65,402
+560877,34,2027-05-01,Fulham,Everton,TIMED,,,,,63,62
+560878,34,2027-05-01,Liverpool,Chelsea,TIMED,,,,,64,61
+560879,34,2027-05-01,Arsenal,Tottenham,TIMED,,,,,57,73
+560880,34,2027-05-01,Crystal Palace,Aston Villa,TIMED,,,,,354,58
+560881,34,2027-05-01,Ipswich Town,Leeds United,TIMED,,,,,349,341
+560882,35,2027-05-08,Man City,Liverpool,TIMED,,,,,65,64
+560883,35,2027-05-08,Leeds United,Arsenal,TIMED,,,,,341,57
+560884,35,2027-05-08,Fulham,Ipswich Town,TIMED,,,,,63,349
+560885,35,2027-05-08,Nottingham,Crystal Palace,TIMED,,,,,351,354
+560886,35,2027-05-08,Brentford,Aston Villa,TIMED,,,,,402,58
+560887,35,2027-05-08,Newcastle,Coventry City,TIMED,,,,,67,1076
+560888,35,2027-05-08,Brighton Hove,Sunderland,TIMED,,,,,397,71
+560889,35,2027-05-08,Tottenham,Chelsea,TIMED,,,,,73,61
+560890,35,2027-05-08,Everton,Hull City,TIMED,,,,,62,322
+560891,35,2027-05-08,Bournemouth,Man United,TIMED,,,,,1044,66
+560892,36,2027-05-15,Sunderland,Bournemouth,TIMED,,,,,71,1044
+560893,36,2027-05-15,Liverpool,Brentford,TIMED,,,,,64,402
+560894,36,2027-05-15,Ipswich Town,Man City,TIMED,,,,,349,65
+560895,36,2027-05-15,Arsenal,Nottingham,TIMED,,,,,57,351
+560896,36,2027-05-15,Hull City,Fulham,TIMED,,,,,322,63
+560897,36,2027-05-15,Man United,Leeds United,TIMED,,,,,66,341
+560898,36,2027-05-15,Crystal Palace,Brighton Hove,TIMED,,,,,354,397
+560899,36,2027-05-15,Aston Villa,Newcastle,TIMED,,,,,58,67
+560900,36,2027-05-15,Chelsea,Everton,TIMED,,,,,61,62
+560901,36,2027-05-15,Coventry City,Tottenham,TIMED,,,,,1076,73
+560902,37,2027-05-23,Brentford,Hull City,TIMED,,,,,402,322
+560903,37,2027-05-23,Newcastle,Crystal Palace,TIMED,,,,,67,354
+560904,37,2027-05-23,Tottenham,Man United,TIMED,,,,,73,66
+560905,37,2027-05-23,Leeds United,Sunderland,TIMED,,,,,341,71
+560906,37,2027-05-23,Brighton Hove,Liverpool,TIMED,,,,,397,64
+560907,37,2027-05-23,Nottingham,Ipswich Town,TIMED,,,,,351,349
+560908,37,2027-05-23,Bournemouth,Chelsea,TIMED,,,,,1044,61
+560909,37,2027-05-23,Fulham,Coventry City,TIMED,,,,,63,1076
+560910,37,2027-05-23,Everton,Arsenal,TIMED,,,,,62,57
+560911,37,2027-05-23,Man City,Aston Villa,TIMED,,,,,65,58
+560912,38,2027-05-30,Ipswich Town,Everton,TIMED,,,,,349,62
+560913,38,2027-05-30,Arsenal,Brighton Hove,TIMED,,,,,57,397
+560914,38,2027-05-30,Liverpool,Bournemouth,TIMED,,,,,64,1044
+560915,38,2027-05-30,Coventry City,Nottingham,TIMED,,,,,1076,351
+560916,38,2027-05-30,Aston Villa,Tottenham,TIMED,,,,,58,73
+560917,38,2027-05-30,Hull City,Newcastle,TIMED,,,,,322,67
+560918,38,2027-05-30,Man United,Fulham,TIMED,,,,,66,63
+560919,38,2027-05-30,Sunderland,Man City,TIMED,,,,,71,65
+560920,38,2027-05-30,Chelsea,Brentford,TIMED,,,,,61,402
+560921,38,2027-05-30,Crystal Palace,Leeds United,TIMED,,,,,354,341

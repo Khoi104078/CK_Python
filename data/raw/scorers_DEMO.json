@@ -1,0 +1,429 @@
+{
+  "competition": {
+    "id": 0,
+    "code": "DEMO",
+    "name": "Giải mẫu (dữ liệu giả lập)"
+  },
+  "scorers": [
+    {
+      "player": {
+        "id": 5001,
+        "name": "Nguyễn Tiến Linh",
+        "section": "Offence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1995-02-15"
+      },
+      "team": {
+        "id": 900001,
+        "name": "Sao Vàng FC",
+        "shortName": "Sao Vàng FC",
+        "tla": "SVC",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 9,
+      "assists": 2,
+      "penalties": 1
+    },
+    {
+      "player": {
+        "id": 5002,
+        "name": "Phạm Tuấn Hải",
+        "section": "Offence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1996-03-15"
+      },
+      "team": {
+        "id": 900001,
+        "name": "Sao Vàng FC",
+        "shortName": "Sao Vàng FC",
+        "tla": "SVC",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 7,
+      "assists": 3,
+      "penalties": 1
+    },
+    {
+      "player": {
+        "id": 5000,
+        "name": "Nguyễn Quang Hải",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1994-01-15"
+      },
+      "team": {
+        "id": 900001,
+        "name": "Sao Vàng FC",
+        "shortName": "Sao Vàng FC",
+        "tla": "SVC",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 6,
+      "assists": 5,
+      "penalties": 1
+    },
+    {
+      "player": {
+        "id": 5015,
+        "name": "Nguyễn Công Phượng",
+        "section": "Offence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "2001-07-15"
+      },
+      "team": {
+        "id": 900006,
+        "name": "Thiên Long",
+        "shortName": "Thiên Long",
+        "tla": "TLG",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 6,
+      "assists": 3,
+      "penalties": 1
+    },
+    {
+      "player": {
+        "id": 5008,
+        "name": "Nguyễn Văn Toàn",
+        "section": "Offence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1994-09-15"
+      },
+      "team": {
+        "id": 900003,
+        "name": "Phượng Hoàng City",
+        "shortName": "Phượng Hoàng City",
+        "tla": "PHC",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 5,
+      "assists": 4,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5019,
+        "name": "Nguyễn Đình Bắc",
+        "section": "Offence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1997-02-15"
+      },
+      "team": {
+        "id": 900007,
+        "name": "Sóng Biển",
+        "shortName": "Sóng Biển",
+        "tla": "SBF",
+        "crest": ""
+      },
+      "playedMatches": 8,
+      "goals": 5,
+      "assists": 2,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5004,
+        "name": "Nguyễn Hoàng Đức",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1998-05-15"
+      },
+      "team": {
+        "id": 900002,
+        "name": "Hải Âu United",
+        "shortName": "Hải Âu United",
+        "tla": "HAU",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 4,
+      "assists": 5,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5012,
+        "name": "Phan Văn Đức",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1998-04-15"
+      },
+      "team": {
+        "id": 900005,
+        "name": "Bão Tố FC",
+        "shortName": "Bão Tố FC",
+        "tla": "BTF",
+        "crest": ""
+      },
+      "playedMatches": 8,
+      "goals": 4,
+      "assists": 2,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5018,
+        "name": "Khuất Văn Khang",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1996-01-15"
+      },
+      "team": {
+        "id": 900007,
+        "name": "Sóng Biển",
+        "shortName": "Sóng Biển",
+        "tla": "SBF",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 3,
+      "assists": 4,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5016,
+        "name": "Trần Minh Vương",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1994-08-15"
+      },
+      "team": {
+        "id": 900006,
+        "name": "Thiên Long",
+        "shortName": "Thiên Long",
+        "tla": "TLG",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 3,
+      "assists": 3,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5013,
+        "name": "Hà Đức Chinh",
+        "section": "Offence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1999-05-15"
+      },
+      "team": {
+        "id": 900005,
+        "name": "Bão Tố FC",
+        "shortName": "Bão Tố FC",
+        "tla": "BTF",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 3,
+      "assists": 1,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5003,
+        "name": "Đỗ Hùng Dũng",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1997-04-15"
+      },
+      "team": {
+        "id": 900002,
+        "name": "Hải Âu United",
+        "shortName": "Hải Âu United",
+        "tla": "HAU",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 2,
+      "assists": 6,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5009,
+        "name": "Vũ Văn Thanh",
+        "section": "Defence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1995-01-15"
+      },
+      "team": {
+        "id": 900004,
+        "name": "Rồng Xanh",
+        "shortName": "Rồng Xanh",
+        "tla": "RXF",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 2,
+      "assists": 3,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5017,
+        "name": "Hồ Tấn Tài",
+        "section": "Defence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1995-09-15"
+      },
+      "team": {
+        "id": 900006,
+        "name": "Thiên Long",
+        "shortName": "Thiên Long",
+        "tla": "TLG",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 2,
+      "assists": 2,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5010,
+        "name": "Bùi Hoàng Việt Anh",
+        "section": "Defence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1996-02-15"
+      },
+      "team": {
+        "id": 900004,
+        "name": "Rồng Xanh",
+        "shortName": "Rồng Xanh",
+        "tla": "RXF",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 2,
+      "assists": 0,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5006,
+        "name": "Đoàn Văn Hậu",
+        "section": "Defence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "2000-07-15"
+      },
+      "team": {
+        "id": 900003,
+        "name": "Phượng Hoàng City",
+        "shortName": "Phượng Hoàng City",
+        "tla": "PHC",
+        "crest": ""
+      },
+      "playedMatches": 8,
+      "goals": 1,
+      "assists": 4,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5014,
+        "name": "Lương Xuân Trường",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "2000-06-15"
+      },
+      "team": {
+        "id": 900005,
+        "name": "Bão Tố FC",
+        "shortName": "Bão Tố FC",
+        "tla": "BTF",
+        "crest": ""
+      },
+      "playedMatches": 8,
+      "goals": 1,
+      "assists": 4,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5022,
+        "name": "Lê Phạm Thành Long",
+        "section": "Midfielder",
+        "nationality": "Vietnam",
+        "dateOfBirth": "2000-05-15"
+      },
+      "team": {
+        "id": 900008,
+        "name": "Lửa Đỏ",
+        "shortName": "Lửa Đỏ",
+        "tla": "LDF",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 1,
+      "assists": 3,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5005,
+        "name": "Quế Ngọc Hải",
+        "section": "Defence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1999-06-15"
+      },
+      "team": {
+        "id": 900002,
+        "name": "Hải Âu United",
+        "shortName": "Hải Âu United",
+        "tla": "HAU",
+        "crest": ""
+      },
+      "playedMatches": 9,
+      "goals": 1,
+      "assists": 1,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5023,
+        "name": "Bùi Tiến Dũng",
+        "section": "Defence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "2001-06-15"
+      },
+      "team": {
+        "id": 900008,
+        "name": "Lửa Đỏ",
+        "shortName": "Lửa Đỏ",
+        "tla": "LDF",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 1,
+      "assists": 0,
+      "penalties": 0
+    },
+    {
+      "player": {
+        "id": 5021,
+        "name": "Nguyễn Thanh Bình",
+        "section": "Defence",
+        "nationality": "Vietnam",
+        "dateOfBirth": "1999-04-15"
+      },
+      "team": {
+        "id": 900008,
+        "name": "Lửa Đỏ",
+        "shortName": "Lửa Đỏ",
+        "tla": "LDF",
+        "crest": ""
+      },
+      "playedMatches": 10,
+      "goals": 0,
+      "assists": 1,
+      "penalties": 0
+    }
+  ]
+}
